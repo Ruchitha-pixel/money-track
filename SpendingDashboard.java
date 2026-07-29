@@ -8,7 +8,7 @@ public class SpendingDashboard {
         String[] merchants = {"Amazon", "Swiggy", "Uber", "Amazon", "Salary"};
         String[] categories = {"Shopping", "Food", "Travel", "Shopping", "Income"};
         String[] months = {"July", "July", "July", "August", "August"};
-        double[] amounts = {2500, 650, 320, 1500, 40000};
+        double[] amounts = {8500, 650, 320, 1500, 40000};
         String[] types = {"Debit", "Debit", "Debit", "Debit", "Credit"};
 
         double totalExpense = 0;
